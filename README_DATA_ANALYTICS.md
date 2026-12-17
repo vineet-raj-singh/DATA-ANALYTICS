@@ -48,71 +48,13 @@ I'm interested in data analytics, data science and technology. I am building pra
 
 *This table represents my learning and working areas; proficiency varies by topic.*
 
-## Repository Structure
-
-```text
-DATA-ANALYTICS/
-│
-├── README.md
-├── .gitignore
-├── LICENSE
-│
-├── 01_CV_and_Resume/
-├── 02_Roadmap_and_Study_Plan/
-├── 03_Excel/
-│   ├── Basics/
-│   ├── Formulas/
-│   ├── Pivot_Tables/
-│   ├── Dashboards/
-│   └── Practice/
-│
-├── 04_SQL_and_MySQL/
-│   ├── Basics/
-│   ├── Joins/
-│   ├── Subqueries/
-│   ├── Window_Functions/
-│   └── Practice/
-│
-├── 05_Python/
-│   ├── Basics/
-│   ├── NumPy/
-│   ├── Pandas/
-│   └── Matplotlib/
-│
-├── 06_Power_BI/
-│   ├── Power_Query/
-│   ├── DAX/
-│   ├── Data_Modeling/
-│   └── Dashboards/
-│
-├── 07_Tableau/
-├── 08_Statistics/
-├── 09_Projects/
-│   ├── 01_IRCTC_Data_Analysis/
-│   ├── 02_Food_Delivery_Analytics/
-│   ├── 03_Sales_Analysis/
-│   ├── 04_HR_Analytics/
-│   └── 05_Ecommerce_Analytics/
-│
-├── 10_Case_Studies/
-├── 11_Datasets/
-├── 12_Notes_and_Revision/
-├── 13_Interview_Preparation/
-├── 14_Certificates/
-└── 15_Resources/
-```
-
-Folders will be populated as the related learning material and work are added.
-
 ## Featured Projects
 
 | Project | Tools | Description |
 |---|---|---|
 | [IRCTC Data Analysis](https://github.com/vineet-raj-singh/IRCTC-Data-Analysis) | Power BI | Railway booking and revenue analysis dashboard |
 | [Food Delivery Business Analytics](https://github.com/vineet-raj-singh/Food-Delivery-Business-Analytics-PowerBI) | Power BI | Business analytics and dashboard project |
-| Sales Data Analysis | To be added | Planned sales analysis project |
-| HR Analytics Dashboard | To be added | Planned HR metrics and workforce analysis |
-| E-commerce Data Analysis | To be added | Planned e-commerce performance analysis |
+
 
 ## Learning Roadmap
 
